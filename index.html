@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>York Truck Repair & Tire Inc.</title>
+  <meta name="description" content="Professional truck repair and tire services in Pickering, Ontario. Call 905-903-3303." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style/main.css" />
+
+  <!-- Icons / Manifest -->
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-180.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0b0e13">
+
+  <!-- Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="York Truck Repair & Tire Inc.">
+  <meta property="og:title" content="York Truck Repair & Tire Inc.">
+  <meta property="og:description" content="Heavy-duty truck repair & tire service in Pickering, ON. Call 905-903-3303.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="York Truck Repair & Tire Inc.">
+  <meta name="twitter:description" content="Heavy-duty truck repair & tire service in Pickering, ON. Call 905-903-3303.">
+  <meta name="twitter:image" content="assets/hero.jpg">
+
+  <!-- ✅ Minimal HERO CSS patch (keeps text on image + fade slides) -->
+  <style id="hero-patch">
+    .hero{position:relative;min-height:clamp(360px,60vw,680px);overflow:hidden}
+    .hero-slides,.hero-overlay{position:absolute;inset:0}
+    .hero-slides{z-index:0}
+    .hero-overlay{
+      z-index:1;
+      background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.62) 100%)
+    }
+    .hero-slide{
+      position:absolute;inset:0;background-size:cover;background-position:center;
+      opacity:0;visibility:hidden;transform:scale(1.02);
+      transition:opacity .6s ease,visibility .6s ease,transform 1s ease
+    }
+    .hero-slide.active{opacity:1;visibility:visible;transform:scale(1)}
+    .hero-content{
+      position:absolute;inset:0;z-index:2;color:#fff;
+      display:grid;align-content:center;justify-items:start;padding:clamp(16px,5vw,48px)
+    }
+    .hero-content h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:0 0 8px}
+    .hero-content p{font-size:clamp(14px,2.4vw,18px);margin:0 0 16px;color:rgba(255,255,255,.92)}
+    .hero-cta .btn{margin-right:10px}
+    .hero-nav{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;margin-top:16px}
+    .hero-prev,.hero-next{
+      width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+      background:rgba(0,0,0,.35);color:#fff;font-size:24px;display:grid;place-items:center;cursor:pointer;
+      transition:background .2s,border-color .2s
+    }
+    .hero-prev:hover,.hero-next:hover{background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.6)}
+    .hero-dots{display:flex;justify-content:center;gap:8px}
+    .hero-dots .dot{
+      width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.6);
+      background:rgba(255,255,255,.25);cursor:pointer;transition:transform .2s,background .2s
+    }
+    .hero-dots .dot.active{background:#fff;border-color:#fff;transform:scale(1.15)}
+    @media (max-width:640px){.hero-prev,.hero-next{width:40px;height:40px;font-size:22px}}
+  </style>
+</head>
+<body data-page="home">
+  <div class="site">
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." />
+          <span>York Truck Repair & Tire Inc.</span>
+        </a>
+
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+        <nav id="navMenu" class="nav-menu" aria-label="Primary">
+          <a href="index.html" class="nav-link" data-page="home" aria-current="page">Home</a>
+          <a href="about.html" class="nav-link" data-page="about">About</a>
+          <a href="services.html" class="nav-link" data-page="services">Services</a>
+          <a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+          <a href="testimonials.html" class="nav-link" data-page="testimonials">Testimonials</a>
+          <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+          <a href="request.html" class="nav-link" data-page="request">Request</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="site-main">
+      <!-- Hero Slider -->
+      <section class="hero hero-bg">
+        <div class="hero-slides" aria-hidden="true">
+          <div class="hero-slide active" style="background-image:url('assets/hero.jpg')"></div>
+          <div class="hero-slide" style="background-image:url('assets/hero-2.jpg')"></div>
+          <div class="hero-slide" style="background-image:url('assets/hero-3.jpg')"></div>
+          <div class="hero-slide" style="background-image:url('assets/hero-4.jpg')"></div>
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <h1>Trusted Truck Repair &amp; Tire Service</h1>
+          <p>
+            Fast, reliable, professional service in <strong>Pickering &amp; Surrounding Area</strong>.<br />
+            Visit us at 1035 Brock Rd Unit 3, Pickering, ON L1W 3T7.
+          </p>
+          <div class="hero-cta">
+            <a href="tel:9059033303" class="btn primary">Call 905-903-3303</a>
+            <a href="contact.html" class="btn outline">Get Directions</a>
+          </div>
+          <div class="hero-nav" aria-label="Hero navigation">
+            <button class="hero-prev" aria-label="Previous slide">‹</button>
+            <div class="hero-dots" aria-label="Slides"></div>
+            <button class="hero-next" aria-label="Next slide">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">About Us</h2>
+          <p>
+            York Truck Repair &amp; Tire Inc. provides comprehensive heavy-duty truck repair and tire service.
+            Our experienced team keeps your fleet on the road with honest diagnostics, quality parts, and quick turnaround.
+          </p>
+          <ul class="about-highlights">
+            <li>Computer diagnostics</li>
+            <li>Brake &amp; suspension</li>
+            <li>Wheel alignment &amp; balancing</li>
+            <li>Tire sales, install &amp; repair</li>
+            <li>Engine diagnostics &amp; repair</li>
+            <li>Transmission &amp; clutch service</li>
+            <li>Electrical &amp; lighting systems</li>
+            <li>Exhaust &amp; emissions service</li>
+            <li>Cooling system repairs</li>
+            <li>Preventive fleet maintenance</li>
+            <li>Heating &amp; A/C (HVAC)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section" style="background: var(--surface);">
+        <div class="container">
+          <h2 class="section-title">Our Services</h2>
+          <div class="grid cards">
+            <article class="card"><h3>Engine &amp; Drivetrain</h3><p>Diagnostics, repairs, preventive maintenance.</p></article>
+            <article class="card"><h3>Brakes &amp; Suspension</h3><p>Air brake service, shocks, suspension repairs.</p></article>
+            <article class="card"><h3>Tire Service</h3><p>Tire mounting, balancing, repairs, sales.</p></article>
+            <article class="card"><h3>Fleet Maintenance</h3><p>Scheduled service programs for fleets.</p></article>
+            <article class="card"><h3>Electrical &amp; Lighting</h3><p>Batteries, alternators, wiring, lights.</p></article>
+            <article class="card"><h3>Exhaust &amp; Emissions</h3><p>Exhaust repair, regen, emissions tests.</p></article>
+            <article class="card"><h3>Cooling Systems</h3><p>Radiators, hoses, coolant, water pumps.</p></article>
+            <article class="card"><h3>Transmission &amp; Clutch</h3><p>Inspections, repairs, replacements.</p></article>
+            <article class="card"><h3>HVAC</h3><p>Cabin heating &amp; A/C diagnostics &amp; repair.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Shop &amp; Work Gallery</h2>
+        <div class="grid gallery" style="margin-top:16px;">
+            <img src="assets/gallery-1.jpg" alt="Shop photo 1" loading="lazy" />
+            <img src="assets/gallery-2.jpg" alt="Shop photo 2" loading="lazy" />
+            <img src="assets/gallery-3.jpg" alt="Shop photo 3" loading="lazy" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer-grid">
+        <!-- Brand & Social -->
+        <div class="footer-col">
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." class="footer-logo" />
+          <p class="footer-legal">© <span id="year"></span> York Truck Repair &amp; Tire Inc. All rights reserved.</p>
+
+          <!-- Social icons -->
+          <div class="footer-social" aria-label="Social media">
+            <a class="social-link" href="https://wa.me/19059033303" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.93 11.93 0 0 0 12.01 0a11.99 11.99 0 1 0 6.86 22.03l.18.1l1.57.87a.75.75 0 0 0 1.09-.65l-.04-1.82a12 12 0 0 0-1.15-16.05zm-8.51 18.02a10.48 10.48 0 1 1 8.78-4.79a.75.75 0 0 0-.1.51l.02.76l-.67-.37a.75.75 0 0 0-.64-.02a10.43 10.43 0 0 1-7.4-.09zM16 13.48c-.2-.1-1.17-.58-1.35-.65c-.18-.07-.31-.1-.44.1s-.5.65-.61.79s-.23.15-.42.05a7.97 7.97 0 0 1-2.35-1.45a8.79 8.79 0 0 1-1.63-2.03c-.17-.29 0-.44.13-.6c.13-.16.29-.37.42-.56c.14-.19.19-.33.29-.56s.05-.41-.02-.56c-.07-.15-.44-1.06-.6-1.45c-.16-.39-.33-.33-.44-.33h-.38c-.13 0-.33.05-.5.24c-.17.19-.66.65-.66 1.58s.68 1.83.77 1.95c.1.13 1.31 2 3.17 2.8c.44.19.79.3 1.06.39c.44.14.85.12 1.17.07c.36-.05 1.17-.48 1.33-.95c.16-.47.16-.87.11-.95c-.05-.08-.18-.13-.38-.23z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 10h4V7h-4V5.5A1.5 1.5 0 0 1 14.5 4H17V1h-2.5A4.5 4.5 0 0 0 10 5.5V7H7v3h3v11h3z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5A5.5 5.5 0 1 1 6.5 13A5.5 5.5 0 0 1 12 7.5m0 2A3.5 3.5 0 1 0 15.5 13A3.5 3.5 0 0 0 12 9.5M18 7.25a.75.75 0 1 1-.75.75A.75.75 0 0 1 18 7.25"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer-col" aria-label="Quick links">
+          <h3 class="footer-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+            <a href="request.html">Request</a>
+          </div>
+        </nav>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h3 class="footer-title">Contact</h3>
+          <div class="footer-contact">
+            <p><strong>Address:</strong> 1035 Brock Rd Unit 3, Pickering, ON L1W 3T7</p>
+            <p><strong>Phone:</strong> <a href="tel:9059033303">905-903-3303</a></p>
+            <p><strong>Email:</strong> <a href="mailto:yorktruckrepairtire@gmail.com">yorktruckrepairtire@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Built with care — road-ready performance and reliable service.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating UI (optional) -->
+  <a class="whatsapp" href="https://wa.me/19059033303" target="_blank" aria-label="WhatsApp" style="position:fixed;right:16px;bottom:78px;z-index:60;text-decoration:none;">💬</a>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" style="position:fixed;right:16px;bottom:24px;z-index:60;border:1px solid #0b0e13;padding:10px 12px;border-radius:10px;background:#fff;">↑</button>
+
+  <!-- Your existing JS -->
+  <script src="js/app.js" defer></script>
+
+  <!-- Auto-year -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+
+  <!-- ✅ Minimal HERO JS patch (auto-rotate + dots; uses your classes) -->
+  <script id="hero-slider">
+    (function () {
+      const hero = document.querySelector(".hero"); if (!hero) return;
+      const wrap = hero.querySelector(".hero-slides"); if (!wrap) return;
+      const slides = Array.from(wrap.querySelectorAll(".hero-slide")); if (slides.length <= 1) return;
+
+      const btnPrev = hero.querySelector(".hero-prev");
+      const btnNext = hero.querySelector(".hero-next");
+      const dotsWrap = hero.querySelector(".hero-dots");
+
+      let index = Math.max(0, slides.findIndex(s => s.classList.contains("active")));
+      if (index === -1) index = 0;
+
+      // build dots if empty
+      let dots = [];
+      if (dotsWrap) {
+        if (!dotsWrap.children.length) {
+          slides.forEach((_, i) => {
+            const b = document.createElement("button");
+            b.type = "button"; b.className = "dot"; b.setAttribute("aria-label", "Go to slide " + (i + 1));
+            b.addEventListener("click", () => { stop(); go(i); start(); });
+            dotsWrap.appendChild(b);
+          });
+        }
+        dots = Array.from(dotsWrap.querySelectorAll(".dot"));
+      }
+
+      const render = () => {
+        slides.forEach((s, i) => s.classList.toggle("active", i === index));
+        dots.forEach((d, i) => d.classList.toggle("active", i === index));
+      };
+      const go = (i) => { index = (i + slides.length) % slides.length; render(); };
+      const next = () => go(index + 1);
+      const prev = () => go(index - 1);
+
+      // autoplay
+      let timer = null, interval = 5000;
+      const start = () => { stop(); timer = setInterval(next, interval); };
+      const stop  = () => { if (timer) { clearInterval(timer); timer = null; } };
+
+      btnNext && btnNext.addEventListener("click", () => { stop(); next(); start(); });
+      btnPrev && btnPrev.addEventListener("click", () => { stop(); prev(); start(); });
+
+      hero.addEventListener("mouseenter", stop);
+      hero.addEventListener("mouseleave", start);
+      hero.addEventListener("focusin", stop);
+      hero.addEventListener("focusout", start);
+
+      render();
+      start();
+    })();
+  </script>
+</body>
+</html>

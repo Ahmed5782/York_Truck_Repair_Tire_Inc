@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request Service — York Truck Repair & Tire Inc.</title>
+  <meta name="description" content="Request a service appointment or quote from York Truck Repair & Tire Inc." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style/main.css" />
+
+  <!-- Favicon / Theme -->
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <meta name="theme-color" content="#0b0e13">
+</head>
+<body data-page="request">
+  <div class="site">
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." />
+          <span>York Truck Repair & Tire Inc.</span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav id="navMenu" class="nav-menu" aria-label="Primary">
+          <a href="index.html" class="nav-link" data-page="home">Home</a>
+          <a href="about.html" class="nav-link" data-page="about">About</a>
+          <a href="services.html" class="nav-link" data-page="services">Services</a>
+          <a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+          <a href="testimonials.html" class="nav-link" data-page="testimonials">Testimonials</a>
+          <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+          <a href="request.html" class="nav-link active" data-page="request" aria-current="page">Request</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="site-main">
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Request Service</h1>
+          <p style="color:var(--muted);margin-bottom:16px">
+            Tell us what you need. You can send by <strong>WhatsApp</strong> or <strong>Email</strong>.
+          </p>
+
+          <!-- Email hook now points to your real Formspree form -->
+          <form id="requestForm" class="contact-form" method="POST" action="https://formspree.io/f/xyzdvaan" novalidate>
+            <!-- Honeypot (spam trap) -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" />
+
+            <label>
+              Name*<br />
+              <input type="text" name="name" required placeholder="Your full name" aria-required="true" />
+              <small class="err" data-for="name" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </label>
+
+            <label>
+              Company<br />
+              <input type="text" name="company" placeholder="Optional" />
+            </label>
+
+            <label>
+              Phone*<br />
+              <input type="tel" name="phone" required placeholder="e.g., 905-123-4567" aria-required="true" />
+              <small class="err" data-for="phone" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </label>
+
+            <label>
+              Email<br />
+              <input type="email" name="email" placeholder="Optional (we'll only use it for updates)" />
+              <small class="err" data-for="email" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </label>
+
+            <label>
+              Preferred Contact*<br />
+              <select name="contact" required aria-required="true">
+                <option value="">Select</option>
+                <option>Phone</option>
+                <option>WhatsApp</option>
+                <option>Email</option>
+              </select>
+              <small class="err" data-for="contact" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </label>
+
+            <label>
+              Vehicle Type*<br />
+              <select name="vehicle" required aria-required="true">
+                <option value="">Select</option>
+                <option>Heavy Truck</option>
+                <option>Light Truck</option>
+                <option>Trailer</option>
+                <option>Other</option>
+              </select>
+              <small class="err" data-for="vehicle" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </label>
+
+            <fieldset style="border:0;padding:0;margin:10px 0 0 0">
+              <legend style="font-weight:700;margin-bottom:6px">Service Needed*</legend>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">
+                <label><input type="checkbox" name="service" value="Engine/Drivetrain" /> Engine/Drivetrain</label>
+                <label><input type="checkbox" name="service" value="Brakes/Suspension" /> Brakes/Suspension</label>
+                <label><input type="checkbox" name="service" value="Tire Service" /> Tire Service</label>
+                <label><input type="checkbox" name="service" value="Electrical/Lighting" /> Electrical/Lighting</label>
+                <label><input type="checkbox" name="service" value="Exhaust/Emissions" /> Exhaust/Emissions</label>
+                <label><input type="checkbox" name="service" value="Cooling System" /> Cooling System</label>
+                <label><input type="checkbox" name="service" value="Transmission/Clutch" /> Transmission/Clutch</label>
+                <label><input type="checkbox" name="service" value="HVAC" /> HVAC</label>
+                <label><input type="checkbox" name="service" value="Fleet Maintenance" /> Fleet Maintenance</label>
+              </div>
+              <small class="err" data-for="service" style="display:block;color:#ffb4b4;margin-top:6px;min-height:1.1em"></small>
+            </fieldset>
+
+            <label style="margin-top:10px">
+              Message<br />
+              <textarea name="message" rows="5" placeholder="Describe the issue or request"></textarea>
+            </label>
+
+            <!-- Hidden metadata for your inbox -->
+            <input type="hidden" name="_subject" value="New Service Request - York Truck Repair" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="page" value="request.html" />
+            <input type="hidden" name="submitted_at" id="submitted_at" />
+
+            <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+              <button type="button" id="sendWhatsApp" class="btn primary">Send via WhatsApp</button>
+              <button type="submit" id="sendEmail" class="btn outline">Send via Email</button>
+            </div>
+
+            <p class="form-msg" id="formMsg" style="margin-top:10px;font-size:.95rem;"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." class="footer-logo" />
+          <p>© <span id="year"></span> York Truck Repair & Tire Inc. All rights reserved.</p>
+
+          <div aria-label="Social media" style="display:flex;gap:10px;margin-top:10px;">
+            <a href="https://wa.me/19059033303" target="_blank" rel="noopener" aria-label="WhatsApp"
+               style="width:38px;height:38px;border:1px solid rgba(255,255,255,.2);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:inherit;">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.52 3.48A11.93 11.93 0 0 0 12.01 0a11.99 11.99 0 1 0 6.86 22.03l.18.1l1.57.87a.75.75 0 0 0 1.09-.65l-.04-1.82a12 12 0 0 0-1.15-16.05zm-8.51 18.02a10.48 10.48 0 1 1 8.78-4.79a.75.75 0 0 0-.1.51l.02.76l-.67-.37a.75.75 0 0 0-.64-.02a10.43 10.43 0 0 1-7.4-.09zM16 13.48c-.2-.1-1.17-.58-1.35-.65c-.18-.07-.31-.1-.44.1s-.5.65-.61.79s-.23.15-.42.05a7.97 7.97 0 0 1-2.35-1.45a8.79 8.79 0 0 1-1.63-2.03c-.17-.29 0-.44.13-.6c.13-.16.29-.37.42-.56c.14-.19.19-.33.29-.56s.05-.41-.02-.56c-.07-.15-.44-1.06-.6-1.45c-.16-.39-.33-.33-.44-.33h-.38c-.13 0-.33.05-.5.24c-.17.19-.66.65-.66 1.58s.68 1.83.77 1.95c.1.13 1.31 2 3.17 2.8c.44.19.79.3 1.06.39c.44.14.85.12 1.17.07c.36-.05 1.17-.48 1.33-.95c.16-.47.16-.87.11-.95c-.05-.08-.18-.13-.38-.23z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"
+               style="width:38px;height:38px;border:1px solid rgba(255,255,255,.2);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:inherit;">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 10h4V7h-4V5.5A1.5 1.5 0 0 1 14.5 4H17V1h-2.5A4.5 4.5 0 0 0 10 5.5V7H7v3h3v11h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"
+               style="width:38px;height:38px;border:1px solid rgba(255,255,255,.2);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:inherit;">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5A5.5 5.5 0 1 1 6.5 13A5.5 5.5 0 0 1 12 7.5m0 2A3.5 3.5 0 1 0 15.5 13A3.5 3.5 0 0 0 12 9.5M18 7.25a.75.75 0 1 1-.75.75A.75.75 0 0 1 18 7.25"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <a href="request.html" aria-current="page">Request</a>
+        </div>
+
+        <div class="footer-contact">
+          <p><strong>Address:</strong> 1035 Brock Rd Unit 3, Pickering, ON L1W 3T7</p>
+          <p><strong>Phone:</strong> <a href="tel:9059033303">905-903-3303</a></p>
+          <p><strong>Email:</strong> <a href="mailto:yorktruckrepairtire@gmail.com">yorktruckrepairtire@gmail.com</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js" defer></script>
+  <script>
+    // Set year + submitted_at
+    document.addEventListener('DOMContentLoaded', function(){
+      var y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+      var ts = document.getElementById('submitted_at');
+      if (ts) ts.value = new Date().toISOString();
+    });
+
+    // Validation + WhatsApp + Email (AJAX to Formspree)
+    (function(){
+      const form = document.getElementById('requestForm');
+      const btnWA = document.getElementById('sendWhatsApp');
+      const btnEmail = document.getElementById('sendEmail');
+      const msg = document.getElementById('formMsg');
+      const phoneWa = '19059033303'; // E.164 digits only (no +)
+
+      function setErr(name, text){
+        const small = form.querySelector('.err[data-for="'+name+'"]');
+        const field = form.elements[name];
+        if (small) small.textContent = text || '';
+        if (field){
+          field.setAttribute('aria-invalid', text ? 'true' : 'false');
+          if (text){
+            field.style.borderColor = '#ff6b6b';
+            field.style.boxShadow = '0 0 0 3px rgba(255,107,107,.25)';
+          } else {
+            field.style.borderColor = '';
+            field.style.boxShadow = '';
+          }
+        }
+      }
+      const getVal = (n) => (form.elements[n]?.value || '').trim();
+      const getServices = () => [...form.querySelectorAll('input[name="service"]:checked')].map(x=>x.value);
+      const validEmail = (v) => !v || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      const validPhone = (v) => v.replace(/\D+/g,'').length >= 7;
+
+      function validate(){
+        let ok = true;
+        if (!getVal('name')) { setErr('name','Name is required.'); ok = false; } else setErr('name','');
+        const ph = getVal('phone');
+        if (!ph) { setErr('phone','Phone is required.'); ok = false; }
+        else if (!validPhone(ph)) { setErr('phone','Enter a valid phone number.'); ok = false; }
+        else setErr('phone','');
+        const em = getVal('email');
+        if (em && !validEmail(em)) { setErr('email','Enter a valid email or leave empty.'); ok = false; } else setErr('email','');
+        if (!getVal('contact')) { setErr('contact','Choose a contact method.'); ok = false; } else setErr('contact','');
+        if (!getVal('vehicle')) { setErr('vehicle','Select vehicle type.'); ok = false; } else setErr('vehicle','');
+        const sv = getServices();
+        const sSmall = form.querySelector('.err[data-for="service"]');
+        if (sv.length === 0) { if (sSmall) sSmall.textContent = 'Select at least one service.'; ok = false; }
+        else if (sSmall) sSmall.textContent = '';
+        return ok;
+      }
+
+      function setStatus(text, good){
+        if (!msg) return;
+        msg.style.display = 'block';
+        msg.textContent = text;
+        msg.style.color = good ? '#b5f3c1' : '#ffb4b4';
+      }
+
+      // WhatsApp
+      btnWA.addEventListener('click', function(){
+        if (!validate()) { setStatus('Please fix the highlighted fields.', false); return; }
+        const d = {
+          name: getVal('name'),
+          company: getVal('company'),
+          phone: getVal('phone'),
+          email: getVal('email'),
+          contact: getVal('contact'),
+          vehicle: getVal('vehicle'),
+          services: getServices().join(', '),
+          message: getVal('message')
+        };
+        const txt = `New Service Request%0A`
+          + `Name: ${encodeURIComponent(d.name)}%0A`
+          + (d.company ? `Company: ${encodeURIComponent(d.company)}%0A` : '')
+          + `Phone: ${encodeURIComponent(d.phone)}%0A`
+          + (d.email ? `Email: ${encodeURIComponent(d.email)}%0A` : '')
+          + `Preferred: ${encodeURIComponent(d.contact)}%0A`
+          + `Vehicle: ${encodeURIComponent(d.vehicle)}%0A`
+          + `Services: ${encodeURIComponent(d.services)}%0A`
+          + (d.message ? `Message: ${encodeURIComponent(d.message)}%0A` : '');
+        window.open(`https://wa.me/${phoneWa}?text=${txt}`, '_blank');
+        setStatus('Opening WhatsApp…', true);
+      });
+
+      // Email (AJAX to Formspree)
+      form.addEventListener('submit', async function(e){
+        e.preventDefault();
+        if (!validate()) { setStatus('Please fix the highlighted fields.', false); return; }
+        if (getVal('_gotcha')) return; // bot
+
+        const endpoint = form.getAttribute('action') || '';
+        if (!/formspree\.io\/f\/.+/.test(endpoint)) {
+          setStatus('Email send is not configured yet. Please provide your Formspree form ID.', false);
+          return;
+        }
+
+        const fd = new FormData(form);
+        const originalText = btnEmail.textContent;
+        btnEmail.disabled = true;
+        btnEmail.textContent = 'Sending…';
+        setStatus('', true);
+
+        try {
+          const res = await fetch(endpoint, { method: 'POST', headers: { 'Accept': 'application/json' }, body: fd });
+          if (res.ok) {
+            setStatus('Thanks! Your request was sent. We will contact you shortly.', true);
+            form.reset();
+            ['name','phone','email','contact','vehicle'].forEach(n=>setErr(n,''));
+            const sSmall = form.querySelector('.err[data-for="service"]'); if (sSmall) sSmall.textContent = '';
+          } else {
+            const data = await res.json().catch(()=>({}));
+            const detail = (data && data.errors && data.errors[0] && data.errors[0].message) ? ` (${data.errors[0].message})` : '';
+            setStatus('Could not send right now' + detail + '. Please try WhatsApp or call 905-903-3303.', false);
+          }
+        } catch (err) {
+          setStatus('Network error. Please try WhatsApp or call 905-903-3303.', false);
+        } finally {
+          btnEmail.disabled = false;
+          btnEmail.textContent = originalText;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

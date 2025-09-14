@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery — York Truck Repair & Tire Inc.</title>
+  <meta name="description" content="Shop and work gallery for York Truck Repair & Tire Inc." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style/main.css" />
+
+  <!-- Icons / Theme -->
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <meta name="theme-color" content="#0b0e13">
+</head>
+<body data-page="gallery">
+  <div class="site">
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." />
+          <span>York Truck Repair & Tire Inc.</span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav id="navMenu" class="nav-menu" aria-label="Primary">
+          <a href="index.html" class="nav-link" data-page="home">Home</a>
+          <a href="about.html" class="nav-link" data-page="about">About</a>
+          <a href="services.html" class="nav-link" data-page="services">Services</a>
+          <a href="gallery.html" class="nav-link" data-page="gallery" aria-current="page">Gallery</a>
+          <a href="testimonials.html" class="nav-link" data-page="testimonials">Testimonials</a>
+          <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="site-main">
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Shop &amp; Work Gallery</h1>
+
+          <div class="grid gallery" style="margin-top:16px;">
+            <img src="assets/gallery-1.jpg" alt="Shop photo 1" loading="lazy" />
+            <img src="assets/gallery-2.jpg" alt="Shop photo 2" loading="lazy" />
+            <img src="assets/gallery-3.jpg" alt="Shop photo 3" loading="lazy" />
+            <img src="assets/gallery-4.jpg" alt="Shop photo 4" loading="lazy" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (aligned + sticky) -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer-grid">
+        <!-- Brand -->
+        <div class="footer-col">
+          <img src="assets/logo.png" alt="York Truck Repair & Tire Inc." class="footer-logo" />
+          <p class="footer-legal">© <span id="year"></span> York Truck Repair &amp; Tire Inc. All rights reserved.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer-col" aria-label="Quick links">
+          <h3 class="footer-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </nav>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h3 class="footer-title">Contact</h3>
+          <div class="footer-contact">
+            <p><strong>Address:</strong> 1035 Brock Rd Unit 3, Pickering, ON L1W 3T7</p>
+            <p><strong>Phone:</strong> <a href="tel:9059033303">905-903-3303</a></p>
+            <p><strong>Email:</strong> <a href="mailto:yorktruckrepairtire@gmail.com">yorktruckrepairtire@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Built with care — road-ready performance and reliable service.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
